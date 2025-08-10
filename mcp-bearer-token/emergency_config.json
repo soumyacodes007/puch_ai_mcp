@@ -1,0 +1,31 @@
+{
+  "emergency_numbers": {
+    "police": "+1-555-0911",
+    "ambulance": "+1-555-0911",
+    "fire": "+1-555-0911"
+  },
+  "emergency_contacts": [
+    {
+      "name": "Emergency Contact 1",
+      "phone": "+1234567890",
+      "relationship": "Family"
+    },
+    {
+      "name": "Emergency Contact 2", 
+      "phone": "+1234567891",
+      "relationship": "Friend"
+    },
+    {
+      "name": "Emergency Contact 3",
+      "phone": "+1234567892", 
+      "relationship": "Work"
+    }
+  ],
+  "user_info": {
+    "name": "John Doe",
+    "medical_conditions": ["Diabetes", "High Blood Pressure"],
+    "allergies": ["Penicillin", "Shellfish"],
+    "blood_type": "O+",
+    "emergency_medical_info": "Diabetic - carries insulin pen"
+  }
+}
